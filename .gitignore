@@ -1,0 +1,25 @@
+# 가상환경
+venv/
+
+# 캐시 데이터 (용량 크고 개인 데이터)
+data/price_cache/
+data/financial_cache/
+
+# KRX 다운로드 파일 (날짜별로 달라짐)
+data/data_3203_*.csv
+
+# 결과물 (개인별로 다름)
+results/
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# VS Code 설정
+.vscode/
+
+# 디버그용 임시 파일
+debug_b*.py
+check_*.py
+fix*.py
+load_per.py
